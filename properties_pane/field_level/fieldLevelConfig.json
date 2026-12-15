@@ -1205,12 +1205,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -1219,6 +1221,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -1226,6 +1229,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -1234,12 +1238,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1374,11 +1380,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -1387,6 +1395,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -1394,6 +1403,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -1402,12 +1412,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1804,12 +1816,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -1818,6 +1832,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -1825,6 +1840,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -1833,12 +1849,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2004,11 +2022,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -2017,6 +2037,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -2024,6 +2045,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -2032,12 +2054,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2410,12 +2434,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -2424,6 +2450,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -2431,6 +2458,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -2439,12 +2467,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2579,11 +2609,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -2592,6 +2624,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -2599,6 +2632,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -2607,12 +2641,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2936,12 +2972,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -2950,6 +2988,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -2957,6 +2996,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -2965,12 +3005,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3105,11 +3147,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Category",
 						"propertyKeyword": "indexCategory",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"defaultValue": "",
@@ -3118,6 +3162,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key order",
 						"propertyKeyword": "indexOrder",
+						"enableForReference": true,
 						"propertyTooltip": "",
 						"propertyType": "select",
 						"options": ["", "ASC", "DESC"]
@@ -3125,6 +3170,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Key block size",
 						"propertyKeyword": "indexBlockSize",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"minValue": 0,
@@ -3133,12 +3179,14 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Ignore index",
 						"propertyKeyword": "indexIgnore",
+						"enableForReference": true,
 						"propertyType": "checkbox",
 						"propertyTooltip": "Indexes can be specified to be ignored by the optimizer"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
