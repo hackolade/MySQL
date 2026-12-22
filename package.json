@@ -63,7 +63,7 @@
     "disabled": false,
     "dependencies": {
         "lodash": "4.18.1",
-        "mysql2": "3.24.3"
+        "mysql2": "3.27.0"
     },
     "simple-git-hooks": {
         "pre-commit": "npm run package && npx lint-staged --config lint-staged.config.js",
